@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-heading: 'Plus Jakarta Sans', sans-serif;
+
+  /* Playful & Cheerful Color Palette (from user mockup) */
+  --color-brand-bg: #FCFAF4;         /* Fondo */
+  --color-brand-bg-dark: #FCFAF4;    /* Lock to light background */
+  --color-brand-card: #FFFFFF;
+  --color-brand-card-dark: #FFFFFF;  /* Lock to white cards */
+  
+  --color-brand-green-soft: #E8F5E9; /* Verde claro */
+  --color-brand-green: #4CAF50;      /* Verde principal */
+  --color-brand-green-dark: #2E7D32; /* Verde oscuro */
+  
+  --color-brand-sky-soft: #F0F9FF;
+  --color-brand-sky: #A7D8F0;        /* Celeste */
+  --color-brand-sky-dark: #0288D1;
+  
+  --color-brand-yellow-soft: #FFFDE7;
+  --color-brand-yellow: #FFD166;     /* Amarillo */
+  --color-brand-yellow-dark: #FBC02D;
+
+  --color-brand-orange-sub: #E67E22; /* Naranja cálido (alto contraste) */
+
+  --color-brand-pink-soft: #FFEFEA;
+  --color-brand-pink: #FF8A65;       /* Coral */
+  --color-brand-pink-dark: #E65A30;
+}
+
+@layer base {
+  html, body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    background-color: var(--color-brand-bg);
+    color: #2B2B2B; /* Texto principal */
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  html.dark body {
+    background-color: var(--color-brand-bg);
+    color: #2B2B2B;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.025em;
+    color: var(--color-brand-green-dark);
+  }
+}
+
+/* Custom premium transitions and animations */
+.smooth-transition {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Float Animation for Organic elements (Leaf, Flower, etc.) */
+@keyframes float {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(3deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+@keyframes float-reverse {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(8px) rotate(-3deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+.animate-float-slow {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: float-reverse 7s ease-in-out infinite;
+}
+
+/* Premium shadows inspired by Airbnb/Notion */
+.shadow-premium {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.02), 0 2px 8px rgba(0, 0, 0, 0.01);
+}
+
+.shadow-premium-hover:hover {
+  box-shadow: 0 20px 40px rgba(46, 125, 50, 0.04), 0 8px 16px rgba(0, 0, 0, 0.01);
+}
+
+/* Hide scrollbar for gallery if needed */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
