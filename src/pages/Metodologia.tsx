@@ -72,12 +72,12 @@ export const Metodologia: React.FC = () => {
             </h3>
           </div>
           <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
-            Concebimos la Plaza Rómulo Gallegos como un **"ambiente preparado"**, un entorno ordenado y estéticamente amigable que promueve la exploración y el aprendizaje autónomo.
+            Concebimos la Plaza Rómulo Gallegos como un <strong>"ambiente preparado"</strong>, un entorno ordenado y estéticamente amigable que promueve la exploración y el aprendizaje autónomo.
           </p>
           <ul className="text-xs text-gray-555 dark:text-gray-400 space-y-2 list-disc pl-4 leading-relaxed">
-            <li>**Libertad de Elección:** El párvulo elige en qué rincón trabajar según sus propios ritmos y necesidades.</li>
-            <li>**Materiales Concretos:** Uso de elementos reales y naturales presentes en la plaza.</li>
-            <li>**Rol del Educador:** Las coordinadoras y voluntarias actúan como guías y observadoras, interviniendo solo cuando es oportuno.</li>
+            <li><strong>Libertad de Elección:</strong> El párvulo elige en qué rincón trabajar según sus propios ritmos y necesidades.</li>
+            <li><strong>Materiales Concretos:</strong> Uso de elementos reales y naturales presentes en la plaza.</li>
+            <li><strong>Rol del Educador:</strong> Las coordinadoras y voluntarias actúan como guías y observadoras, interviniendo solo cuando es oportuno.</li>
           </ul>
         </Card>
 
@@ -89,12 +89,12 @@ export const Metodologia: React.FC = () => {
             </h3>
           </div>
           <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
-            Integramos el principio del **"espacio público como tercer educador"**, donde las relaciones socioculturales y el entorno físico educan de manera colaborativa.
+            Integramos el principio del <strong>"espacio público como tercer educador"</strong>, donde las relaciones socioculturales y el entorno físico educan de manera colaborativa.
           </p>
           <ul className="text-xs text-gray-555 dark:text-gray-400 space-y-2 list-disc pl-4 leading-relaxed">
-            <li>**El Entorno que Comunica:** El parque y sus elementos son fuentes inagotables de diálogo y desafíos.</li>
-            <li>**Escucha Activa:** Las experiencias pedagógicas emergen de los intereses manifestados por los niños durante el juego.</li>
-            <li>**Cien Lenguajes:** Fomentamos la expresión dramática, gráfica y constructiva del párvulo.</li>
+            <li><strong>El Entorno que Comunica:</strong> El parque y sus elementos son fuentes inagotables de diálogo y desafíos.</li>
+            <li><strong>Escucha Activa:</strong> Las experiencias pedagógicas emergen de los intereses manifestados por los niños durante el juego.</li>
+            <li><strong>Cien Lenguajes:</strong> Fomentamos la expresión dramática, gráfica y constructiva del párvulo.</li>
           </ul>
         </Card>
       </div>

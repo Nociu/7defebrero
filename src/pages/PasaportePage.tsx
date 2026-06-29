@@ -45,10 +45,10 @@ export const PasaportePage: React.FC = () => {
             Nuestra evaluación no califica al párvulo, sino que monitorea y documenta sus procesos de aprendizaje y participación activa de forma respetuosa.
           </p>
           <ul className="text-xs text-gray-555 dark:text-gray-400 space-y-2 leading-relaxed list-disc pl-4">
-            <li>**Registro de Observación:** Registro descriptivo del desarrollo del párvulo en cada experiencia.</li>
-            <li>**Registro Fotográfico:** Resguardo visual de las experiencias y producciones del niño (previa autorización de la familia).</li>
-            <li>**Lista de Cotejo:** Evaluación de la autonomía, interacción, convivencia y resolución de problemas.</li>
-            <li>**Bitácora de Campo:** Registro diario del equipo pedagógico para evaluar aspectos a mejorar en el espacio público.</li>
+            <li><strong>Registro de Observación:</strong> Registro descriptivo del desarrollo del párvulo en cada experiencia.</li>
+            <li><strong>Registro Fotográfico:</strong> Resguardo visual de las experiencias y producciones del niño (previa autorización de la familia).</li>
+            <li><strong>Lista de Cotejo:</strong> Evaluación de la autonomía, interacción, convivencia y resolución de problemas.</li>
+            <li><strong>Bitácora de Campo:</strong> Registro diario del equipo pedagógico para evaluar aspectos a mejorar en el espacio público.</li>
           </ul>
         </Card>
 
@@ -65,9 +65,9 @@ export const PasaportePage: React.FC = () => {
             Al finalizar el periodo, celebramos y reconocemos el esfuerzo, perseverancia y convivencia de los párvulos junto a toda la comunidad.
           </p>
           <ul className="text-xs text-gray-555 dark:text-gray-400 space-y-2 leading-relaxed list-disc pl-4">
-            <li>**Pasaporte Completo:** Los sellos de participación acreditan que los niños vivieron las experiencias clave.</li>
-            <li>**Entrega de Diplomas:** Reconocimiento al compromiso e integración comunitaria de las familias y párvulos.</li>
-            <li>**Ceremonia Comunitaria:** Evento vecinal en la Plaza Rómulo Gallegos para estrechar vínculos y festejar colectivamente.</li>
+            <li><strong>Pasaporte Completo:</strong> Los sellos de participación acreditan que los niños vivieron las experiencias clave.</li>
+            <li><strong>Entrega de Diplomas:</strong> Reconocimiento al compromiso e integración comunitaria de las familias y párvulos.</li>
+            <li><strong>Ceremonia Comunitaria:</strong> Evento vecinal en la Plaza Rómulo Gallegos para estrechar vínculos y festejar colectivamente.</li>
           </ul>
         </Card>
       </div>

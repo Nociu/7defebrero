@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Phone, Mail, MapPin, Calendar } from 'lucide-react';
+import Logo from './Shared/Logo';
 
 export const Footer: React.FC = () => {
   return (
@@ -10,9 +11,7 @@ export const Footer: React.FC = () => {
           {/* Brand Col */}
           <div className="space-y-4">
             <div className="flex items-center gap-2">
-              <span className="w-8 h-8 rounded-full bg-brand-green flex items-center justify-center text-white font-bold text-sm">
-                PC
-              </span>
+              <Logo size="sm" />
               <span className="text-base font-extrabold text-gray-900 dark:text-white">
                 Pequeños Ciudadanos
               </span>

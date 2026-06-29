@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
+import Logo from './Shared/Logo';
 
 export const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -27,9 +28,7 @@ export const Navbar: React.FC = () => {
           {/* Logo Brand */}
           <div className="flex items-center">
             <Link to="/" className="flex items-center gap-2 group">
-              <span className="w-9 h-9 rounded-2xl bg-gradient-to-tr from-brand-green via-brand-yellow to-brand-sky flex items-center justify-center text-white font-extrabold text-sm shadow-md select-none group-hover:rotate-6 group-hover:scale-105 smooth-transition border border-brand-green-soft dark:border-brand-card-dark">
-                PC
-              </span>
+              <Logo size="sm" className="group-hover:rotate-6 group-hover:scale-105" />
               <div className="flex flex-col">
                 <span className="text-sm font-extrabold text-gray-900 dark:text-white leading-tight">
                   Pequeños Ciudadanos

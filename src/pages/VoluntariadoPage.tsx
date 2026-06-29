@@ -82,11 +82,11 @@ export const VoluntariadoPage: React.FC = () => {
             <h3 className="font-extrabold text-sm text-gray-900 dark:text-white flex items-center gap-2">
               <HeartHandshake className="w-5 h-5 text-brand-green" /> ¿Por qué ser voluntario?
             </h3>
-            <ul className="text-xs text-gray-500 dark:text-gray-400 space-y-3 leading-relaxed list-disc pl-4">
-              <li>**Impacto Directo:** Apoyarás a párvulos de 1 a 5 años en un entorno de aprendizaje libre y seguro.</li>
-              <li>**Experiencia Pedagógica:** Pon en práctica enfoques innovadores basados en Montessori y Reggio Emilia.</li>
-              <li>**Vínculo Comunitario:** Sé parte activa del desarrollo social de la Población Siete de Febrero.</li>
-              <li>**Capacitación Continua:** Recibe guías de aprendizaje y talleres antes de incorporarte.</li>
+            <ul className="text-xs text-gray-550 dark:text-gray-400 space-y-3 leading-relaxed list-disc pl-4">
+              <li><strong>Impacto Directo:</strong> Apoyarás a párvulos de 1 a 5 años en un entorno de aprendizaje libre y seguro.</li>
+              <li><strong>Experiencia Pedagógica:</strong> Pon en práctica enfoques innovadores basados en Montessori y Reggio Emilia.</li>
+              <li><strong>Vínculo Comunitario:</strong> Sé parte activa del desarrollo social de la Población Siete de Febrero.</li>
+              <li><strong>Capacitación Continua:</strong> Recibe guías de aprendizaje y talleres antes de incorporarte.</li>
             </ul>
           </Card>
 

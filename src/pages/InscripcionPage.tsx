@@ -82,10 +82,10 @@ export const InscripcionPage: React.FC = () => {
               <Info className="w-5 h-5 text-brand-green" /> Información Importante
             </h3>
             <ul className="text-xs text-gray-500 dark:text-gray-400 space-y-3 leading-relaxed list-disc pl-4">
-              <li>**Carácter Gratuito:** No existe cobro de matrícula ni mensualidad.</li>
-              <li>**Participación Familiar:** El apoderado o tutor debe acompañar y participar activamente del encuentro pedagógico.</li>
-              <li>**Flexibilidad Pedagógica:** Las inasistencias justificadas son comprensibles. Nos enfocamos en la calidad de la experiencia.</li>
-              <li>**Pasaporte de Sellos:** Al incorporarse, cada niño recibe su propio Pasaporte para registrar sus aprendizajes.</li>
+              <li><strong>Carácter Gratuito:</strong> No existe cobro de matrícula ni mensualidad.</li>
+              <li><strong>Participación Familiar:</strong> El apoderado o tutor debe acompañar y participar activamente del encuentro pedagógico.</li>
+              <li><strong>Flexibilidad Pedagógica:</strong> Las inasistencias justificadas son comprensibles. Nos enfocamos en la calidad de la experiencia.</li>
+              <li><strong>Pasaporte de Sellos:</strong> Al incorporarse, cada niño recibe su propio Pasaporte para registrar sus aprendizajes.</li>
             </ul>
           </Card>
 
@@ -115,7 +115,7 @@ export const InscripcionPage: React.FC = () => {
                   ¡Inscripción Exitosa!
                 </h3>
                 <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed max-w-sm mx-auto">
-                  La inscripción de **{form.nombreNino}** se ha registrado correctamente en nuestro sistema. El equipo de coordinación se comunicará contigo vía telefónica o correo para confirmar el inicio de las actividades.
+                  La inscripción de <strong>{form.nombreNino}</strong> se ha registrado correctamente en nuestro sistema. El equipo de coordinación se comunicará contigo vía telefónica o correo para confirmar el inicio de las actividades.
                 </p>
                 <div className="pt-2">
                   <Button variant="outline" size="sm" onClick={() => setSuccess(false)}>

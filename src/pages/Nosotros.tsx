@@ -31,7 +31,7 @@ export const Nosotros: React.FC = () => {
             <HeartHandshake className="w-5 h-5" />
           </span>
           <h3 className="text-lg font-bold text-gray-900 dark:text-white">
-            El Propósito
+            Nuestro Propósito
           </h3>
           <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
             Transformar la Plaza Rómulo Gallegos en un espacio educativo comunitario donde los párvulos de 1 a 5 años de la Población Siete de Febrero puedan participar de experiencias significativas y contextualizadas que complementen su desarrollo integral.
@@ -43,7 +43,7 @@ export const Nosotros: React.FC = () => {
             <Eye className="w-5 h-5" />
           </span>
           <h3 className="text-lg font-bold text-gray-900 dark:text-white">
-            La Visión
+            Nuestra Visión
           </h3>
           <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
             Consolidarnos como un referente de educación no formal comunitaria e itinerante. Deseamos crear un tejido social sólido donde familias, vecinos y organizaciones colaboren activamente en el resguardo de la infancia y la reapropiación del espacio público.
@@ -61,7 +61,7 @@ export const Nosotros: React.FC = () => {
             Como resultado de un exhaustivo diagnóstico territorial realizado en la Plaza Rómulo Gallegos y sus alrededores, se identificó la necesidad latente de habilitar espacios seguros e integradores para la primera infancia en el sector. La Población Siete de Febrero (también conocida como Nueva Guanaco) cuenta con una comunidad viva pero con escaso acceso a áreas formativas y lúdicas al aire libre para los párvulos.
           </p>
           <p>
-            Bajo esta premisa, se estructuró **"Pequeños Ciudadanos: Aprendiendo y creciendo en comunidad"**, una propuesta pedagógica de carácter voluntario y libre. El programa busca acoger a todos los niños y niñas, independiente de si asisten a sala cuna, jardín infantil, o si aún no ingresan al sistema formal, favoreciendo la socialización y la estimulación oportuna.
+            Bajo esta premisa, se estructuró <strong>"Pequeños Ciudadanos: Aprendiendo y creciendo en comunidad"</strong>, una propuesta pedagógica de carácter voluntario y libre. El programa busca acoger a todos los niños y niñas, independiente de si asisten a sala cuna, jardín infantil, o si aún no ingresan al sistema formal, favoreciendo la socialización y la estimulación oportuna.
           </p>
         </div>
       </Card>
